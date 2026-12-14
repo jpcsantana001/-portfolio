@@ -11,7 +11,7 @@ export function Experience() {
         <Reveal>
           <SectionHeading
             title="Experiência"
-            description="Minha evolução profissional, do suporte técnico ao desenvolvimento full stack."
+            description="Minha trajetória: do suporte técnico e do desenvolvimento full stack à assessoria de diretoria."
           />
         </Reveal>
 

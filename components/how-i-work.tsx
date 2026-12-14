@@ -1,10 +1,10 @@
 import {
-  BugIcon,
-  Code2Icon,
+  BarChart3Icon,
   DatabaseIcon,
-  GitBranchIcon,
+  ListChecksIcon,
+  MessagesSquareIcon,
+  SearchIcon,
   RocketIcon,
-  ServerIcon,
   ShieldCheckIcon,
   SparklesIcon,
   TestTube2Icon,
@@ -15,10 +15,10 @@ import { SectionHeading } from "./section-heading";
 import { principles } from "@/lib/data";
 
 const icons: Record<string, React.ComponentType<{ size?: number; className?: string }>> = {
-  "Desenvolvimento orientado a problemas": BugIcon,
-  "Clean Code": Code2Icon,
-  Git: GitBranchIcon,
-  APIs: ServerIcon,
+  "Entender o problema primeiro": SearchIcon,
+  "Organização e acompanhamento": ListChecksIcon,
+  "Comunicação clara": MessagesSquareIcon,
+  "Decisão baseada em dados": BarChart3Icon,
   "Banco de dados": DatabaseIcon,
   Segurança: ShieldCheckIcon,
   Testes: TestTube2Icon,
@@ -33,13 +33,13 @@ export function HowIWork() {
         <Reveal>
           <SectionHeading
             title="Como eu trabalho"
-            description="Práticas que guiam meu jeito de construir software."
+            description="Práticas que guiam meu trabalho — na assessoria e nos sistemas."
           />
         </Reveal>
 
         <div className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
           {principles.map((p, i) => {
-            const Icon = icons[p.title] ?? Code2Icon;
+            const Icon = icons[p.title] ?? SparklesIcon;
             return (
               <Reveal key={p.title} delay={(i % 3) * 40}>
                 <div className="flex gap-4">

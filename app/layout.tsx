@@ -16,6 +16,8 @@ export const metadata: Metadata = {
   description: personal.tagline,
   keywords: [
     "João Pedro Santana",
+    "Assessor de Diretoria",
+    "Ademicon",
     "Software Engineer",
     "Full Stack Developer",
     "Desenvolvedor Full Stack",

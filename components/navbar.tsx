@@ -9,7 +9,7 @@ import { openCommandPalette, useShortcutLabel } from "./command-palette";
 const links = [
   { href: "#sobre", label: "Sobre" },
   { href: "#experiencia", label: "Experiência" },
-  { href: "#stack", label: "Stack" },
+  { href: "#stack", label: "Competências" },
   { href: "#projetos", label: "Projetos" },
   { href: "#como-trabalho", label: "Como trabalho" },
   { href: "#contato", label: "Contato" },

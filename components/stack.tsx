@@ -10,7 +10,7 @@ export function Stack() {
     <section id="stack" className="border-b border-line py-20 md:py-28">
       <Container>
         <Reveal>
-          <SectionHeading title="Stack & tecnologias" />
+          <SectionHeading title="Competências & tecnologias" />
         </Reveal>
 
         <Reveal delay={60}>

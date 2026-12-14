@@ -15,8 +15,8 @@ export function Contact() {
               Vamos conversar
             </h2>
             <p className="mx-auto mt-3 max-w-prose text-muted">
-              Aberto a novas oportunidades, projetos e conversas sobre desenvolvimento
-              de software.
+              Aberto a novas oportunidades, projetos e conversas sobre gestão, área
+              comercial e desenvolvimento de software.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

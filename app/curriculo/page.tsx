@@ -13,7 +13,7 @@ import {
 
 export const metadata: Metadata = {
   title: "Currículo — João Pedro Santana",
-  description: "Currículo de João Pedro Santana dos Anjos — Software Engineer / Full Stack Developer.",
+  description: "Currículo de João Pedro Santana dos Anjos — Assessor de Diretoria Júnior e Desenvolvedor Full Stack.",
   robots: { index: false, follow: true },
 };
 
@@ -55,15 +55,13 @@ export default function CurriculoPage() {
 
       <Section title="Resumo">
         <p>
-          Desenvolvedor full stack e estudante de Engenharia de Software, hoje
-          Assessor de Diretoria Júnior na Hub33 / Ademicon. Atuei no
-          desenvolvimento e na evolução de sistemas web usados no ambiente
-          empresarial — autenticação, controle de acesso (RBAC), dashboards e
-          módulos administrativos — com JavaScript, TypeScript, React, Next.js,
-          Node.js, Supabase e PostgreSQL, e sigo apoiando automações e testes
-          desses sistemas. Antes da área de desenvolvimento,
-          passei por suporte de TI e integração de dados, experiência que uso
-          para entender o problema antes de escrever a solução.
+          Assessor de Diretoria Júnior na Hub33 / Ademicon e estudante de
+          Engenharia de Software na Unipar. Apoio a Diretoria Regional na
+          organização de demandas, agenda executiva, documentos, relatórios
+          comerciais e indicadores. Entrei na empresa como desenvolvedor full
+          stack e sigo cuidando da manutenção e da evolução do Gestor360, o
+          sistema de gestão interno (Next.js, TypeScript, Supabase e
+          PostgreSQL). Antes, passei por suporte de TI e integração de dados.
         </p>
       </Section>
 

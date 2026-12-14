@@ -8,11 +8,11 @@
 export const personal = {
   name: "João Pedro Santana",
   fullName: "João Pedro Santana dos Anjos",
-  role: "Software Engineer | Full Stack Developer",
+  role: "Assessor de Diretoria Júnior · Desenvolvedor Full Stack",
   age: 19,
   location: "Umuarama, PR",
   tagline:
-    "Construo e evoluo sistemas web usados por uma empresa de verdade — de autenticação e controle de acesso a dashboards de gestão — com um ecossistema moderno de JavaScript e TypeScript.",
+    "Assessoro a Diretoria Regional da Ademicon Noroeste na organização de demandas, agenda executiva, indicadores e relatórios comerciais — e sigo cuidando do Gestor360, o sistema de gestão usado pela empresa.",
   status: "Assessor de Diretoria Júnior na Hub33 / Ademicon",
   email: "joaoanjossantana@gmail.com",
   github: "https://github.com/jpcsantana001",
@@ -160,6 +160,7 @@ export const experiences: Experience[] = [
       "Preparação de documentos, apresentações, atas e sínteses.",
       "Montagem de relatórios comerciais e organização de indicadores.",
       "Uso de inteligência artificial e apoio a automações e testes dos sistemas.",
+      "Manutenção e evolução do Gestor360 e de outros sistemas internos da empresa.",
     ],
   },
   {
@@ -240,28 +241,28 @@ export type Specialty = {
 
 export const specialties: Specialty[] = [
   {
-    title: "Arquitetura de sistemas",
-    description: "Estruturação de sistemas internos pensando em requisitos, manutenção e crescimento.",
+    title: "Gestão de demandas da Diretoria",
+    description: "Organização e acompanhamento de demandas, pendências e prazos até a conclusão.",
   },
   {
-    title: "Autenticação & RBAC",
-    description: "Controle de acesso, permissões e perfis de usuário em sistemas de gestão.",
+    title: "Agenda executiva",
+    description: "Organização de agenda, visitas às unidades, feedbacks e treinamentos.",
   },
   {
-    title: "Dashboards & gestão",
-    description: "Módulos administrativos e painéis para acompanhar operação e resultados.",
+    title: "Relatórios & indicadores",
+    description: "Montagem de relatórios comerciais e organização de indicadores para apoiar decisões.",
   },
   {
-    title: "Integração de sistemas & APIs",
-    description: "Conexão entre banco de dados, serviços e módulos internos.",
+    title: "Documentos & apresentações",
+    description: "Preparação de documentos, apresentações, atas e sínteses do que foi decidido.",
   },
   {
-    title: "Engenharia de requisitos",
-    description: "Levantamento e organização de requisitos antes de construir a solução.",
+    title: "Sistemas de gestão",
+    description: "Manutenção e evolução do Gestor360: autenticação, permissões, dashboards e módulos administrativos.",
   },
   {
-    title: "IA aplicada ao desenvolvimento",
-    description: "Uso de ferramentas de IA para acelerar desenvolvimento, debugging e pesquisa.",
+    title: "IA & automação",
+    description: "Uso de inteligência artificial e apoio a automações e testes para ganhar tempo na rotina.",
   },
 ];
 
@@ -272,7 +273,7 @@ export const gestor360 = {
   stack:
     "Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Supabase/PostgreSQL · Vercel",
   description:
-    "Plataforma de gestão empresarial desenvolvida pela equipe da Hub33 para centralizar processos e informações da empresa. Faço parte do time que desenvolve e evolui o sistema — não é um projeto pessoal, mas um produto real em produção no qual contribuo diretamente.",
+    "Plataforma de gestão empresarial desenvolvida pela equipe da Hub33 para centralizar processos e informações da empresa. Participei do time que desenvolveu o sistema e sigo cuidando da manutenção e da evolução dele junto com o trabalho de assessoria — não é um projeto pessoal, mas um produto real em produção.",
   modules: [
     "Autenticação e login",
     "Usuários e perfis",
@@ -332,20 +333,20 @@ export type Principle = {
 
 export const principles: Principle[] = [
   {
-    title: "Desenvolvimento orientado a problemas",
-    description: "Entender o problema real antes de escrever a primeira linha de código.",
+    title: "Entender o problema primeiro",
+    description: "Compreender a necessidade real antes de propor uma solução — no processo ou no código.",
   },
   {
-    title: "Clean Code",
-    description: "Código legível e organizado, pensado para quem vai dar manutenção depois.",
+    title: "Organização e acompanhamento",
+    description: "Cada demanda registrada, com responsável e prazo, acompanhada até ser concluída.",
   },
   {
-    title: "Git",
-    description: "Histórico de mudanças claro e colaboração organizada em equipe.",
+    title: "Comunicação clara",
+    description: "Atas, sínteses e retornos objetivos, para que todos saibam o que foi combinado.",
   },
   {
-    title: "APIs",
-    description: "Integrações bem definidas entre sistemas e serviços.",
+    title: "Decisão baseada em dados",
+    description: "Indicadores e relatórios organizados para dar visibilidade aos resultados.",
   },
   {
     title: "Banco de dados",
@@ -439,5 +440,5 @@ export const robotics = {
   place: "Colégio SESI Umuarama",
   roles: ["Programador", "Monitor de programação", "Capitão da equipe"],
   description:
-    "Durante o ensino médio no Colégio SESI de Umuarama integrei a equipe de robótica. Entrei como programador, passei a monitor da programação e cheguei a capitão da equipe. Foi onde aprendi a trabalhar sob pressão, coordenar pessoas e aplicar raciocínio técnico em problemas reais — base que trago para o desenvolvimento de software. A participação se encerrou com a conclusão do ensino médio, em dezembro de 2025.",
+    "Durante o ensino médio no Colégio SESI de Umuarama integrei a equipe de robótica. Entrei como programador, passei a monitor da programação e cheguei a capitão da equipe. Foi onde aprendi a trabalhar sob pressão, coordenar pessoas e aplicar raciocínio técnico em problemas reais — base que trago para a assessoria e para o desenvolvimento de software. A participação se encerrou com a conclusão do ensino médio, em dezembro de 2025.",
 };

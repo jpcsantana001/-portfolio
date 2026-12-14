@@ -38,7 +38,7 @@ export function useShortcutLabel() {
 const sections = [
   { id: "sobre", label: "Sobre mim" },
   { id: "experiencia", label: "Experiência" },
-  { id: "stack", label: "Stack" },
+  { id: "stack", label: "Competências" },
   { id: "projetos", label: "Projetos" },
   { id: "como-trabalho", label: "Como trabalho" },
   { id: "formacao", label: "Formação" },

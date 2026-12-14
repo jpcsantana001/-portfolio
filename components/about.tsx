@@ -18,6 +18,11 @@ const facts = [
     value: "Assessor de Diretoria Júnior",
     detail: "Hub33 / Ademicon",
   },
+  {
+    label: "Sistemas",
+    value: "Gestor360",
+    detail: "Manutenção e evolução",
+  },
 ];
 
 export function About() {
@@ -32,23 +37,23 @@ export function About() {
           <Reveal delay={60}>
             <div className="max-w-prose space-y-5 text-muted">
               <p>
-                Comecei minha trajetória em tecnologia através de suporte técnico e
-                programação, e fui evoluindo naturalmente para o desenvolvimento full
-                stack. Hoje curso Engenharia de Software na Unipar e atuo como
-                Assessor de Diretoria Júnior na Hub33, empresa ligada à Ademicon, em
-                Umuarama-PR, depois de começar lá como estagiário de Desenvolvimento
-                Full Stack.
+                Sou Assessor de Diretoria Júnior na Hub33, empresa ligada à Ademicon,
+                em Umuarama-PR. Apoio a Diretoria Regional no dia a dia: organizo e
+                acompanho demandas e pendências, cuido da agenda executiva, das
+                visitas, feedbacks e treinamentos, preparo documentos, apresentações
+                e atas, e monto relatórios comerciais e indicadores.
               </p>
               <p className="border-l-2 border-signal/60 pl-4 text-ink">
-                Trabalho diretamente na evolução do Gestor360, sistema de gestão
-                usado internamente pela empresa — desde autenticação e controle de
-                acesso até dashboards e módulos administrativos.
+                Cheguei à assessoria pelo desenvolvimento: entrei na empresa como
+                estagiário Full Stack e sigo cuidando do Gestor360, o sistema de
+                gestão usado internamente — o que me deixa unir a visão do negócio
+                com a de quem constrói a ferramenta.
               </p>
               <p>
-                Tenho interesse particular em arquitetura de sistemas, banco de
-                dados e no uso de inteligência artificial como ferramenta de
-                produtividade no dia a dia do desenvolvimento — sempre buscando
-                entender o problema antes de escrever a solução.
+                Comecei em tecnologia pelo suporte técnico e pela programação, e hoje
+                curso Engenharia de Software na Unipar. Uso inteligência artificial
+                e automação como ferramentas de produtividade — sempre buscando
+                entender o problema antes de propor a solução.
               </p>
             </div>
           </Reveal>
