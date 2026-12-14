@@ -173,7 +173,7 @@ export const experiences: Experience[] = [
       "Desenvolvimento de funcionalidades para sistemas internos da empresa.",
       "Integração com banco de dados e APIs.",
       "Correção de bugs e melhorias em sistemas existentes.",
-      "Participação na evolução do Gestor360, sistema de gestão da empresa.",
+      "Condução da migração do Gestor360 do Abacus.AI (no-code) para Next.js, Supabase e Vercel, sem perda de dados e com cerca de 94% de redução no custo mensal.",
       "Trabalho com autenticação, permissões, RBAC, dashboards, módulos administrativos e regras de negócio.",
       "Uso de Git/GitHub e ambientes de desenvolvimento e deploy.",
       "Contato constante com tecnologias modernas do ecossistema JavaScript/TypeScript.",
@@ -226,6 +226,7 @@ export const techStack: string[] = [
   "CSS",
   "SQL",
   "PostgreSQL",
+  "Prisma",
   "Pentaho",
   "Supabase",
   "Vercel",
@@ -268,62 +269,88 @@ export const specialties: Specialty[] = [
 
 export type TechGroup = { area: string; items: string };
 
+export type CaseItem = { title: string; text: string };
+
 export const gestor360 = {
   name: "Gestor360",
+  subtitle: "Sistema de gestão comercial da Ademicon Noroeste",
+  meta: "Hub33 / Ademicon Noroeste · ago. 2026 – atual · Estagiário Full Stack, hoje Assessor de Diretoria Júnior",
   stack:
-    "Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Supabase/PostgreSQL · Vercel",
+    "Next.js · TypeScript · Prisma · PostgreSQL (Supabase) · Vercel · Resend · Cloudflare Turnstile · API da Anthropic (Claude) · GitHub",
   description:
-    "Plataforma de gestão empresarial desenvolvida pela equipe da Hub33 para centralizar processos e informações da empresa. Participei do time que desenvolveu o sistema e sigo cuidando da manutenção e da evolução dele junto com o trabalho de assessoria — não é um projeto pessoal, mas um produto real em produção.",
+    "Conduzi a migração de um sistema interno de gestão, usado por consultores, gestores e diretoria de várias unidades, da plataforma no-code Abacus.AI para uma stack própria com Next.js, Supabase e Vercel. Não houve perda de dados nem de funcionalidades, e o custo mensal de infraestrutura caiu bastante. Depois da migração, continuei evoluindo o sistema com novos módulos, como a central de leads, o ranking ao vivo para TV e o ponto eletrônico.",
+  context:
+    "O Gestor360 é o sistema que a regional usa no dia a dia para metas, vendas, leads, pipeline, equipes, PDI, financeiro e indicadores das unidades. Ele foi construído no Abacus.AI, uma plataforma no-code. Isso deixava o código preso à plataforma e gerava um custo mensal alto e imprevisível.",
+  work: [
+    {
+      title: "Migração da plataforma",
+      text: "Planejei e conduzi a migração para Vercel (aplicação) e Supabase (banco e arquivos): exportação e restauração do banco, migração dos arquivos, ensaio geral antes da virada, redirecionamento do domínio antigo e troca das integrações externas (webhook de leads, e-mail e Google Agenda).",
+    },
+    {
+      title: "Fluxo de desenvolvimento profissional",
+      text: "Código versionado no GitHub, mudanças entregues em pull requests, prévias na Vercel para conferir antes de publicar e conferência de números entre a prévia e a produção.",
+    },
+    {
+      title: "Segurança e controle de acesso",
+      text: "Escopo de dados por perfil e unidade, bloqueio de gravação no modo de visualização, captcha no login e testes automatizados das regras de permissão.",
+    },
+    {
+      title: "IA integrada ao sistema",
+      text: "Integração com a API da Anthropic (Claude) para o assistente interno e análises.",
+    },
+  ] satisfies CaseItem[],
+  newModules: [
+    {
+      title: "Central de Leads",
+      text: "Recebe leads de anúncios da Meta, distribui por unidade e gestor e tem aceite do consultor com encaminhamento direto para o WhatsApp e a pipeline dele.",
+    },
+    {
+      title: "Ponto Eletrônico",
+      text: "Registro e gestão de jornada.",
+    },
+    {
+      title: "Modo TV / Ranking",
+      text: "Telas ao vivo para as unidades, incluindo campanhas sazonais.",
+    },
+    {
+      title: "Teste DISC no PDI",
+      text: "Com análise por IA.",
+    },
+    {
+      title: "Visualizar como perfil",
+      text: "O diretor vê exatamente o que cada usuário vê, em modo somente leitura e com registro em log.",
+    },
+    {
+      title: "Pipeline e painel da diretoria",
+      text: "Ajustes na pipeline e no painel da diretoria.",
+    },
+  ] satisfies CaseItem[],
+  results: [
+    { value: "0", text: "perda de dados ou de funcionalidades na migração" },
+    { value: "~94%", text: "de redução no custo mensal da operação em relação à plataforma anterior" },
+    { value: "Próprio", text: "o sistema passou a ser código da empresa, versionado e independente de plataforma" },
+  ],
+  skills: [
+    "Arquitetura web full stack",
+    "Migração de banco de dados",
+    "Controle de acesso (RBAC)",
+    "Integrações via webhook",
+    "Deploy contínuo",
+    "Desenvolvimento assistido por IA (Claude Code)",
+    "Levantamento de requisitos com a diretoria",
+  ],
   modules: [
-    "Autenticação e login",
-    "Usuários e perfis",
-    "Controle de acesso / RBAC",
-    "Unidades",
-    "Cadastro de pessoas",
-    "Consultores",
-    "Equipes",
-    "Auditoria",
-    "Comercial",
-    "Produção",
     "Metas",
-    "Dashboards",
-    "Gestão",
+    "Vendas",
+    "Leads",
+    "Pipeline",
+    "Equipes",
+    "PDI",
     "Financeiro",
-    "Recursos Humanos",
+    "Indicadores",
+    "Ponto Eletrônico",
+    "Modo TV / Ranking",
   ],
-  highlights: [
-    "Gestão comercial e financeira multiunidade em produção, com motor de cálculo de comissão e repasse mensal implementado em PL/pgSQL.",
-    "Permissões modeladas por capacidade, com Row Level Security aplicado em cerca de 64 tabelas e auditoria de exposição do schema.",
-    "Pipeline de importação de planilhas (XLSX/CSV) com conciliação, prévia e confirmação por hash antes da gravação.",
-    "Ambiente de homologação separado da produção, com migrations idempotentes que reconstroem o schema do zero a partir do Git.",
-  ],
-  tech: [
-    {
-      area: "Front-end",
-      items:
-        "Next.js 16 (App Router, Server Actions), React 19, TypeScript, Tailwind CSS 4, next-themes",
-    },
-    {
-      area: "Back-end & dados",
-      items:
-        "PostgreSQL via Supabase (@supabase/ssr), funções PL/pgSQL, views, migrations versionadas, Row Level Security por capacidade, triggers e controle de concorrência",
-    },
-    {
-      area: "Infraestrutura",
-      items:
-        "Vercel (deploy, cron jobs e previews), Docker para o Supabase local, Supabase CLI, Git/GitHub com branches, PRs e revisão",
-    },
-    {
-      area: "Integrações",
-      items:
-        "Cloudflare Turnstile na proteção de login, Resend para e-mail transacional, Google Drive API para ingestão de planilhas, exceljs e papaparse na importação XLSX/CSV",
-    },
-    {
-      area: "Qualidade & segurança",
-      items:
-        "Suíte de testes SQL (9 arquivos, 72 asserções) cobrindo motor de cálculo, RLS, exposição de schema e concorrência; headers de segurança HTTP (CSP, nosniff, Referrer-Policy, Permissions-Policy)",
-    },
-  ] satisfies TechGroup[],
 };
 
 export type Principle = {
@@ -447,7 +474,6 @@ export const robotics = {
 // Financeiro360 — estudo de caso exibido na seção de projetos.
 // -----------------------------------------------------------------------
 
-export type CaseItem = { title: string; text: string };
 
 export const financeiro360 = {
   name: "Financeiro360",
