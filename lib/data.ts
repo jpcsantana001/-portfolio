@@ -442,3 +442,98 @@ export const robotics = {
   description:
     "Durante o ensino médio no Colégio SESI de Umuarama integrei a equipe de robótica. Entrei como programador, passei a monitor da programação e cheguei a capitão da equipe. Foi onde aprendi a trabalhar sob pressão, coordenar pessoas e aplicar raciocínio técnico em problemas reais — base que trago para a assessoria e para o desenvolvimento de software. A participação se encerrou com a conclusão do ensino médio, em dezembro de 2025.",
 };
+
+// -----------------------------------------------------------------------
+// Financeiro360 — estudo de caso exibido na seção de projetos.
+// -----------------------------------------------------------------------
+
+export type CaseItem = { title: string; text: string };
+
+export const financeiro360 = {
+  name: "Financeiro360",
+  subtitle: "Sistema de gestão financeira e de comissões",
+  meta: "Hub33 / Ademicon Noroeste · set.–dez. 2026 · Full Stack",
+  problem:
+    "Uma rede de franquias de consórcio com 7 unidades controlava comissões, repasses aos consultores e despesas em planilhas, em sistemas separados e em pagamentos via Pix sem registro no sistema. O mesmo consultor aparecia em vários lugares, os valores não batiam entre as fontes e as conferências mensais eram feitas à mão.",
+  solutionIntro:
+    "Um sistema web único, com uma só base de dados, que centraliza:",
+  solution: [
+    {
+      title: "Comissões e repasses",
+      text: "Importa o extrato mensal da administradora, casa cada parcela paga com a venda certa, calcula a comissão de cada consultor e supervisor (com imposto e IR) e agrupa os valores em lotes de pagamento por unidade.",
+    },
+    {
+      title: "Ajustes",
+      text: "Descontos e acréscimos por pessoa e por mês, cada um com motivo e histórico. O cancelamento não apaga o registro.",
+    },
+    {
+      title: "Lançamentos financeiros",
+      text: "Contas a pagar e a receber, com fluxo de aprovação de despesas.",
+    },
+    {
+      title: "DRE",
+      text: "Resultado do mês por competência. Lançamentos ainda sem classificação aparecem numa linha própria em vez de sumir.",
+    },
+    {
+      title: "Conciliação bancária",
+      text: "Importa extratos OFX, XLSX e CSV, classifica os movimentos com regras automáticas, detecta linhas duplicadas e deixa as transferências entre empresas do grupo fora do faturamento.",
+    },
+    {
+      title: "Folha mensal",
+      text: "Salários, 13º, férias, bônus e rescisão.",
+    },
+    {
+      title: "Base compartilhada",
+      text: "Login, perfis, permissões por unidade, cadastro único de pessoas e auditoria.",
+    },
+  ] satisfies CaseItem[],
+  decisions: [
+    {
+      title: "Regras críticas no banco",
+      text: "O cálculo de comissões e a abertura e o pagamento de lotes rodam em funções PL/pgSQL, e o banco é a única porta de escrita. Isso impede, por exemplo, que a mesma comissão entre em dois lotes.",
+    },
+    {
+      title: "Separar os fatos",
+      text: "O lançamento diz quanto a pessoa tem direito; o repasse diz quando o dinheiro saiu. Assim o histórico de comissões nunca é alterado retroativamente.",
+    },
+    {
+      title: "Importação idempotente",
+      text: "Cada arquivo importado é identificado por um hash, então o mesmo extrato nunca entra duas vezes.",
+    },
+    {
+      title: "Segurança",
+      text: "Row Level Security no PostgreSQL e permissões por perfil e por unidade.",
+    },
+    {
+      title: "Validação antes de confiar",
+      text: "Antes de colocar o sistema em uso, simulei um mês inteiro de repasses numa cópia do banco e expliquei, item por item, toda a diferença em relação ao que tinha sido pago de fato. Depois, refiz cálculos de forma independente e eles bateram ao centavo.",
+    },
+  ] satisfies CaseItem[],
+  stack: [
+    {
+      area: "Front-end",
+      items: "Next.js (App Router, Server Actions), React 19, TypeScript, Tailwind CSS 4",
+    },
+    {
+      area: "Dados",
+      items: "PostgreSQL / Supabase — PL/pgSQL, migrations versionadas, RLS, triggers",
+    },
+    {
+      area: "Infraestrutura",
+      items: "Vercel, Docker, GitHub",
+    },
+    {
+      area: "Integrações",
+      items: "exceljs, papaparse, Resend, Cloudflare Turnstile",
+    },
+    {
+      area: "Qualidade",
+      items: "Suíte de testes em SQL cobrindo o cálculo, o RLS e a concorrência",
+    },
+  ] satisfies TechGroup[],
+  results: [
+    "Repasses mensais das 7 unidades calculados e conferidos dentro do sistema, sem planilha paralela.",
+    "Ajustes que antes ficavam salvos só no navegador de uma pessoa passaram a ter histórico e auditoria.",
+    "Lançamentos de outro sistema financeiro migrados para a base central.",
+  ],
+};

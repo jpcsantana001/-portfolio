@@ -2,6 +2,7 @@ import { Container } from "./container";
 import { Reveal } from "./reveal";
 import { SectionHeading } from "./section-heading";
 import { gestor360 } from "@/lib/data";
+import { Financeiro360Case } from "./financeiro360";
 
 export function Projects() {
   return (
@@ -12,7 +13,11 @@ export function Projects() {
         </Reveal>
 
         <Reveal delay={60}>
-          <article className="overflow-hidden rounded-xl border border-line bg-surface">
+          <Financeiro360Case />
+        </Reveal>
+
+        <Reveal delay={90}>
+          <article className="mt-6 overflow-hidden rounded-xl border border-line bg-surface">
             <header className="border-b border-line p-8 md:p-10">
               <div className="flex flex-wrap items-center gap-3">
                 <h3 className="text-2xl font-medium text-ink">{gestor360.name}</h3>
