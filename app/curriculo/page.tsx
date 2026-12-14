@@ -55,11 +55,13 @@ export default function CurriculoPage() {
 
       <Section title="Resumo">
         <p>
-          Desenvolvedor full stack e estudante de Engenharia de Software. Atuo no
+          Desenvolvedor full stack e estudante de Engenharia de Software, hoje
+          Assessor de Diretoria Júnior na Hub33 / Ademicon. Atuei no
           desenvolvimento e na evolução de sistemas web usados no ambiente
           empresarial — autenticação, controle de acesso (RBAC), dashboards e
           módulos administrativos — com JavaScript, TypeScript, React, Next.js,
-          Node.js, Supabase e PostgreSQL. Antes da área de desenvolvimento,
+          Node.js, Supabase e PostgreSQL, e sigo apoiando automações e testes
+          desses sistemas. Antes da área de desenvolvimento,
           passei por suporte de TI e integração de dados, experiência que uso
           para entender o problema antes de escrever a solução.
         </p>
@@ -67,7 +69,7 @@ export default function CurriculoPage() {
 
       <Section title="Experiência">
         {experiences.map((exp) => (
-          <article key={exp.company} className="cv-entry">
+          <article key={`${exp.company}-${exp.role}`} className="cv-entry">
             <div className="cv-entry-head">
               <h3>
                 {exp.company} <span className="cv-sep">·</span>{" "}

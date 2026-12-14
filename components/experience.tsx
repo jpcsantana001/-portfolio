@@ -17,7 +17,7 @@ export function Experience() {
 
         <ol className="relative space-y-5 border-l border-line pl-6 md:pl-10">
           {experiences.map((exp, i) => (
-            <Reveal key={exp.company} delay={i * 50}>
+            <Reveal key={`${exp.company}-${exp.role}`} delay={i * 50}>
               <li className="relative">
                 <span
                   aria-hidden="true"

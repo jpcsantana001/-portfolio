@@ -1,3 +1,5 @@
+import Image from "next/image";
+import stagePhoto from "@/assets/joao-pedro-palco.jpg";
 import { Container } from "./container";
 import { Reveal } from "./reveal";
 import { SectionHeading } from "./section-heading";
@@ -13,7 +15,7 @@ const facts = [
   },
   {
     label: "Atuação atual",
-    value: "Estagiário Full Stack",
+    value: "Assessor de Diretoria Júnior",
     detail: "Hub33 / Ademicon",
   },
 ];
@@ -33,8 +35,9 @@ export function About() {
                 Comecei minha trajetória em tecnologia através de suporte técnico e
                 programação, e fui evoluindo naturalmente para o desenvolvimento full
                 stack. Hoje curso Engenharia de Software na Unipar e atuo como
-                estagiário de Desenvolvimento Full Stack na Hub33, empresa ligada à
-                Ademicon, em Umuarama-PR.
+                Assessor de Diretoria Júnior na Hub33, empresa ligada à Ademicon, em
+                Umuarama-PR, depois de começar lá como estagiário de Desenvolvimento
+                Full Stack.
               </p>
               <p className="border-l-2 border-signal/60 pl-4 text-ink">
                 Trabalho diretamente na evolução do Gestor360, sistema de gestão
@@ -51,6 +54,15 @@ export function About() {
           </Reveal>
 
           <Reveal delay={120}>
+            <figure className="mb-8 overflow-hidden rounded-2xl border border-line bg-surface p-2">
+              <Image
+                src={stagePhoto}
+                alt={`${personal.fullName} apresentando em um palco, com microfone`}
+                placeholder="blur"
+                sizes="(max-width: 768px) 90vw, 26rem"
+                className="h-auto w-full rounded-xl"
+              />
+            </figure>
             <dl className="divide-y divide-line border-y border-line">
               {facts.map((f) => (
                 <div

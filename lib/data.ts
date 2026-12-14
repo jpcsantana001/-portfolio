@@ -13,7 +13,7 @@ export const personal = {
   location: "Umuarama, PR",
   tagline:
     "Construo e evoluo sistemas web usados por uma empresa de verdade — de autenticação e controle de acesso a dashboards de gestão — com um ecossistema moderno de JavaScript e TypeScript.",
-  status: "Estagiário Full Stack na Hub33 / Ademicon",
+  status: "Assessor de Diretoria Júnior na Hub33 / Ademicon",
   email: "joaoanjossantana@gmail.com",
   github: "https://github.com/jpcsantana001",
   linkedin:
@@ -151,9 +151,22 @@ export const experiences: Experience[] = [
   {
     company: "Hub33 / Ademicon",
     brand: "ademicon",
-    role: "Estagiário de Desenvolvimento Full Stack",
-    period: "ago. 2026 – atual",
+    role: "Assessor de Diretoria Júnior",
+    period: "dez. 2026 – atual",
     current: true,
+    bullets: [
+      "Organização e acompanhamento das demandas e pendências da Diretoria.",
+      "Organização da agenda executiva, visitas, feedbacks e treinamentos.",
+      "Preparação de documentos, apresentações, atas e sínteses.",
+      "Montagem de relatórios comerciais e organização de indicadores.",
+      "Uso de inteligência artificial e apoio a automações e testes dos sistemas.",
+    ],
+  },
+  {
+    company: "Hub33 / Ademicon",
+    brand: "ademicon",
+    role: "Estagiário de Desenvolvimento Full Stack",
+    period: "ago. 2026 – nov. 2026",
     bullets: [
       "Desenvolvimento e manutenção de sistemas web, atuando em frontend e backend.",
       "Desenvolvimento de funcionalidades para sistemas internos da empresa.",
